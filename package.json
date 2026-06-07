@@ -1,0 +1,13 @@
+{
+  "name": "sachi-studio",
+  "version": "1.0.0",
+  "description": "Premium Wedding Photography & Videography - Sachi Studio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
