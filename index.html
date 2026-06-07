@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sachi Studio – Premium Wedding Photography & Videography in Gopalganj, Bihar. Capturing love, emotions & memories that last forever. Shaadiyan, Jo Hamesha Jinda Rahein." />
+  <meta name="keywords" content="wedding photography, wedding videography, Gopalganj, Bihar, Sachi Studio, Indian wedding, bride shoot, couple shoot, candid photography" />
+  <meta name="author" content="Sachi Studio" />
+  <meta property="og:title" content="Sachi Studio | Premium Wedding Photography & Videography" />
+  <meta property="og:description" content="Capturing Love, Emotions & Memories That Last Forever. Shaadiyan, Jo Hamesha Jinda Rahein." />
+  <meta property="og:type" content="website" />
+  <title>Sachi Studio | Premium Wedding Photography & Videography – Gopalganj, Bihar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">S</div>
+      <div class="preloader-text">Sachi Studio</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== FLOATING PARTICLES ===== -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-s">S</span>
+        <span class="logo-text">achi Studio</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Our Work</a></li>
+        <li><a href="#video" class="nav-link">Videos</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="tel:+917367016329" class="nav-cta" id="nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-slide active" style="background-image: url('images/couple-1.png')"></div>
+      <div class="hero-slide" style="background-image: url('images/couple-2.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('images/wedding-ceremony.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-line"></span>
+        <span>Wedding Photography & Videography</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title reveal-up delay-1">
+        <span class="title-sachi">Sachi</span>
+        <span class="title-studio">Studio</span>
+      </h1>
+      <p class="hero-subtitle reveal-up delay-2">Capturing Love, Emotions & Memories That Last Forever</p>
+      <p class="hero-tagline reveal-up delay-3">"Shaadiyan, Jo Hamesha Jinda Rahein."</p>
+      <div class="hero-buttons reveal-up delay-4">
+        <a href="tel:+917367016329" class="btn btn-primary" id="hero-book-btn">
+          <i class="fas fa-phone-alt"></i>
+          Book Now
+        </a>
+        <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="btn btn-outline" id="hero-portfolio-btn">
+          <i class="fas fa-images"></i>
+          View Portfolio
+        </a>
+      </div>
+      <div class="hero-scroll reveal-up delay-5">
+        <div class="scroll-indicator">
+          <span class="scroll-dot"></span>
+        </div>
+        <span>Scroll Down</span>
+      </div>
+    </div>
+    <div class="hero-slide-nav">
+      <button class="slide-dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+      <button class="slide-dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+      <button class="slide-dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+    </div>
+    <div class="hero-stats reveal-up delay-5">
+      <div class="stat-item">
+        <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Weddings</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="1000">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Happy Families</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about section-padding">
+    <div class="about-bg-decor"></div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="about-img-main">
+            <img src="images/photographer.jpg" alt="Sachi Studio - Our Photographer" loading="lazy" />
+            <div class="img-border-decor"></div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="images/groom-portrait.jpg" alt="Sachi Studio - Groom Portrait" loading="lazy" />
+          </div>
+          <div class="about-experience-badge">
+            <span class="exp-number">5+</span>
+            <span class="exp-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">About <span class="gold-text">Sachi Studio</span></h2>
+          <div class="gold-divider"></div>
+          <p class="about-text">
+            Sachi Studio is not just a Photography & Videography company — it is an emotion connected with thousands of families.
+          </p>
+          <p class="about-text">
+            We don't simply click pictures; we capture smiles, emotions, and unforgettable memories. Our mission is to make every bride, groom, and family feel comfortable, confident, and joyful during their special moments.
+          </p>
+          <p class="about-text">
+            From creative wedding photography to cinematic videography, we focus on capturing genuine emotions and timeless memories with premium quality.
+          </p>
+          <p class="about-text">
+            We never rush moments — because every emotion deserves to be remembered beautifully.
+          </p>
+          <blockquote class="about-quote">
+            <i class="fas fa-quote-left"></i>
+            "Shaadiyan, Jo Hamesha Jinda Rahein."
+          </blockquote>
+          <div class="about-features">
+            <div class="about-feature-item">
+              <i class="fas fa-camera-retro"></i>
+              <span>Creative Photography</span>
+            </div>
+            <div class="about-feature-item">
+              <i class="fas fa-film"></i>
+              <span>Cinematic Videography</span>
+            </div>
+            <div class="about-feature-item">
+              <i class="fas fa-heart"></i>
+              <span>Emotional Storytelling</span>
+            </div>
+            <div class="about-feature-item">
+              <i class="fas fa-star"></i>
+              <span>Premium Quality</span>
+            </div>
+          </div>
+          <a href="tel:+917367016329" class="btn btn-primary">
+            <i class="fas fa-phone-alt"></i> Talk to Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR WORK SECTION ===== -->
+  <section id="work" class="work section-padding dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Portfolio</div>
+        <h2 class="section-title">Our <span class="gold-text">Work</span></h2>
+        <div class="gold-divider center"></div>
+        <p class="section-subtitle">Every frame is a story. Every moment is a memory worth keeping forever.</p>
+      </div>
+      <div class="work-categories reveal-up">
+        <button class="work-tab active" data-category="all" id="tab-all">All</button>
+        <button class="work-tab" data-category="bride" id="tab-bride">Bride Shoot</button>
+        <button class="work-tab" data-category="couple" id="tab-couple">Couple Shoot</button>
+        <button class="work-tab" data-category="candid" id="tab-candid">Candid Shoot</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <!-- Bride Shoot Cards -->
+        <div class="work-card reveal-up" data-category="bride">
+          <div class="work-card-inner">
+            <img src="images/bride-portrait.png" alt="Bride Shoot - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Bride Shoot</span>
+                <h3>Bridal Radiance</h3>
+                <p>Every bride deserves to feel like royalty on her special day.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-card reveal-up delay-1" data-category="bride">
+          <div class="work-card-inner">
+            <img src="images/bride-portrait2.jpg" alt="Bride Shoot 2 - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Bride Shoot</span>
+                <h3>Golden Moments</h3>
+                <p>Capturing the grace and elegance of Indian brides.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Couple Shoot Cards -->
+        <div class="work-card reveal-up delay-2" data-category="couple">
+          <div class="work-card-inner">
+            <img src="images/couple-1.png" alt="Couple Shoot - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Couple Shoot</span>
+                <h3>Love in Every Frame</h3>
+                <p>Romantic and cinematic couple portraits.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Candid Cards -->
+        <div class="work-card reveal-up delay-3" data-category="candid">
+          <div class="work-card-inner">
+            <img src="images/candid-1.jpg" alt="Candid Wedding Dance - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Candid Shoot</span>
+                <h3>Pure Joy</h3>
+                <p>Genuine moments captured with a candid touch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-card reveal-up delay-1" data-category="couple">
+          <div class="work-card-inner">
+            <img src="images/couple-2.jpg" alt="Couple Shoot 2 - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Couple Shoot</span>
+                <h3>Eternal Bond</h3>
+                <p>Two souls, one beautiful moment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-card reveal-up delay-2" data-category="candid">
+          <div class="work-card-inner">
+            <img src="images/candid-2.jpg" alt="Candid Celebration - Sachi Studio" loading="lazy" />
+            <div class="work-card-overlay">
+              <div class="work-card-content">
+                <span class="work-card-category">Candid Shoot</span>
+                <h3>Unscripted Celebrations</h3>
+                <p>Real emotions, real people, timeless memories.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-cta reveal-up">
+        <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="btn btn-primary" id="work-portfolio-btn">
+          <i class="fas fa-external-link-alt"></i> View Full Portfolio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO SECTION ===== -->
+  <section id="video" class="video-section section-padding">
+    <div class="video-parallax-bg"></div>
+    <div class="video-overlay"></div>
+    <div class="container">
+      <div class="video-content reveal-up">
+        <div class="section-label light">Cinematic Films</div>
+        <h2 class="section-title light">🎬 Professional Wedding <span class="gold-text">Videography</span> 💍✨</h2>
+        <div class="gold-divider center"></div>
+        <p class="video-subtitle">We create cinematic wedding films that you will treasure for a lifetime.</p>
+        <div class="video-features">
+          <div class="video-feature reveal-left">
+            <div class="video-feature-icon"><i class="fas fa-bolt"></i></div>
+            <div class="video-feature-text">
+              <h4>Fast Delivery</h4>
+              <p>Your memories delivered on time, every time.</p>
+            </div>
+          </div>
+          <div class="video-feature reveal-up">
+            <div class="video-feature-icon"><i class="fas fa-film"></i></div>
+            <div class="video-feature-text">
+              <h4>Smooth Transitions & Cinematic Look</h4>
+              <p>Hollywood-grade transitions and color grading.</p>
+            </div>
+          </div>
+          <div class="video-feature reveal-right">
+            <div class="video-feature-icon"><i class="fas fa-star"></i></div>
+            <div class="video-feature-text">
+              <h4>Professional Quality Editing</h4>
+              <p>Every frame edited with precision and passion.</p>
+            </div>
+          </div>
+        </div>
+        <div class="video-showcase reveal-up">
+          <div class="video-frame">
+            <img src="images/couple-shoot.jpg" alt="Wedding Videography Sample" loading="lazy" />
+            <div class="play-overlay">
+              <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="play-btn" id="play-btn" aria-label="View Video Samples">
+                <i class="fas fa-play"></i>
+              </a>
+              <span class="play-text">Watch Our Films</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="btn btn-primary reveal-up" id="video-samples-btn">
+          <i class="fas fa-video"></i> View Previous Work Samples
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why-us" class="why-us section-padding">
+    <div class="why-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Our Promise</div>
+        <h2 class="section-title">Why Choose <span class="gold-text">Sachi Studio?</span></h2>
+        <div class="gold-divider center"></div>
+        <p class="section-subtitle">We are not just photographers — we are memory makers.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up" id="why-creative">
+          <div class="why-card-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>Creative Photography Ideas</h3>
+          <p>We bring fresh, unique, and creative concepts to every shoot, making your wedding stand out.</p>
+          <div class="why-card-line"></div>
+        </div>
+        <div class="why-card reveal-up delay-1" id="why-editing">
+          <div class="why-card-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <h3>High Quality Editing</h3>
+          <p>Premium post-processing with color grading, retouching, and cinematic finishing touches.</p>
+          <div class="why-card-line"></div>
+        </div>
+        <div class="why-card reveal-up delay-2" id="why-storytelling">
+          <div class="why-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Emotional Storytelling</h3>
+          <p>Every wedding has a story — we tell it beautifully through every frame and every film.</p>
+          <div class="why-card-line"></div>
+        </div>
+        <div class="why-card reveal-up delay-3" id="why-coverage">
+          <div class="why-card-icon">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h3>Professional Wedding Coverage</h3>
+          <p>Complete coverage from Haldi to Vidaai — not a single precious moment goes uncaptured.</p>
+          <div class="why-card-line"></div>
+        </div>
+        <div class="why-card reveal-up delay-1" id="why-communication">
+          <div class="why-card-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>Comfortable Communication</h3>
+          <p>We make you feel at ease, ensuring you look natural and joyful in every photo.</p>
+          <div class="why-card-line"></div>
+        </div>
+        <div class="why-card reveal-up delay-2" id="why-delivery">
+          <div class="why-card-icon">
+            <i class="fas fa-shipping-fast"></i>
+          </div>
+          <h3>Timely Delivery</h3>
+          <p>Your memories delivered on schedule — because we respect your time as much as your emotions.</p>
+          <div class="why-card-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS SECTION ===== -->
+  <section id="testimonials" class="testimonials section-padding dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Happy Families</div>
+        <h2 class="section-title">Words of <span class="gold-text">Love</span></h2>
+        <div class="gold-divider center"></div>
+        <p class="section-subtitle">Real reviews from real families who trusted us with their most precious moments.</p>
+      </div>
+      <div class="testimonials-slider reveal-up">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>"Amazing photography and beautiful memories! Sachi Studio captured every emotional moment of our wedding with such perfection. We were speechless when we saw the final photos."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <div class="author-info">
+                <h4>Priya & Rohit</h4>
+                <span>Patna, Bihar</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>"Very professional team and cinematic work. The wedding film they created for us is like a Bollywood movie — every transition, every moment is perfect. Highly recommended!"</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <div class="author-info">
+                <h4>Anita & Suresh</h4>
+                <span>Gopalganj, Bihar</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>"Best wedding photography experience. From mehandi to vidaai, they captured everything beautifully. Our family loved every single photo. The team made us feel so comfortable."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <div class="author-info">
+                <h4>Meera & Vikram</h4>
+                <span>Siwan, Bihar</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>"We are so grateful to Sachi Studio! The photos are stunning and the video made our parents cry with happiness. True artists who know how to capture genuine emotions."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <div class="author-info">
+                <h4>Kavita & Ajay</h4>
+                <span>Motihari, Bihar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="sliderPrev" aria-label="Previous testimonial">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="slider-dots" id="sliderDots">
+            <button class="slider-dot-btn active" aria-label="Testimonial 1"></button>
+            <button class="slider-dot-btn" aria-label="Testimonial 2"></button>
+            <button class="slider-dot-btn" aria-label="Testimonial 3"></button>
+            <button class="slider-dot-btn" aria-label="Testimonial 4"></button>
+          </div>
+          <button class="slider-btn next" id="sliderNext" aria-label="Next testimonial">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact section-padding">
+    <div class="contact-bg-decor"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's <span class="gold-text">Connect</span></h2>
+        <div class="gold-divider center"></div>
+        <p class="section-subtitle">Ready to book us for your special day? Reach out — we'd love to hear your story.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-card" id="contact-phone-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Phone</h4>
+              <p>+91 7367016329</p>
+              <a href="tel:+917367016329" class="contact-link">Call Now →</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-location-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Address</h4>
+              <p>Bahora Tola, NH-28,<br>Gopalganj, Bihar</p>
+              <a href="https://maps.google.com/?q=Gopalganj,Bihar" target="_blank" class="contact-link">Get Directions →</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-portfolio-card">
+            <div class="contact-icon">
+              <i class="fas fa-images"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Portfolio</h4>
+              <p>View our complete collection of work</p>
+              <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="contact-link">View Portfolio →</a>
+            </div>
+          </div>
+          <div class="contact-action-buttons">
+            <a href="tel:+917367016329" class="btn btn-primary" id="contact-call-btn">
+              <i class="fas fa-phone-alt"></i> Call Now
+            </a>
+            <a href="https://wa.me/917367016329" target="_blank" class="btn btn-whatsapp" id="contact-whatsapp-btn">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" class="btn btn-outline" id="contact-portfolio-btn">
+              <i class="fas fa-images"></i> Portfolio
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal-right">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28831.86!2d84.4281!3d26.4714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3993c2d2d8e3e2a3%3A0x1234567890abcdef!2sGopalganj%2C%20Bihar!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Sachi Studio Location - Gopalganj, Bihar"
+              aria-label="Google Map showing Sachi Studio location"
+            ></iframe>
+          </div>
+          <div class="map-overlay-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Sachi Studio</strong>
+              <span>Bahora Tola, NH-28, Gopalganj</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-s">S</span>
+              <span class="logo-text">achi Studio</span>
+            </div>
+            <p class="footer-tagline">"Shaadiyan, Jo Hamesha Jinda Rahein."</p>
+            <p class="footer-desc">Premium Wedding Photography & Videography capturing the emotions and love of your special moments.</p>
+            <div class="footer-social">
+              <a href="https://wa.me/917367016329" target="_blank" class="social-icon" aria-label="WhatsApp" id="footer-whatsapp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram" id="footer-instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Facebook" id="footer-facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="YouTube" id="footer-youtube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home" id="footer-home-link">Home</a></li>
+              <li><a href="#about" id="footer-about-link">About</a></li>
+              <li><a href="#work" id="footer-work-link">Our Work</a></li>
+              <li><a href="https://drive.google.com/drive/folders/1dET5OqKD0KNC7cr7SS04JvxA6_KsEkVV" target="_blank" id="footer-portfolio-link">Portfolio</a></li>
+              <li><a href="#contact" id="footer-contact-link">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Services</h4>
+            <ul class="footer-links">
+              <li><a href="#work">Wedding Photography</a></li>
+              <li><a href="#video">Cinematic Videography</a></li>
+              <li><a href="#work">Bride Shoot</a></li>
+              <li><a href="#work">Couple Shoot</a></li>
+              <li><a href="#work">Candid Photography</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4>Contact Us</h4>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+917367016329">+91 7367016329</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Bahora Tola, NH-28,<br>Gopalganj, Bihar</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/917367016329" target="_blank">Chat on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Sachi Studio. All Rights Reserved. | Crafted with <i class="fas fa-heart" style="color:#C9A84C;"></i> in Gopalganj, Bihar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <a href="https://wa.me/917367016329" target="_blank" class="whatsapp-float" id="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with Us!</span>
+  </a>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+      <i class="fas fa-times"></i>
+    </button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Sachi Studio Portfolio" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
